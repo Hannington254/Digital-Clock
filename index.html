@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="bg-gradient-to-br from-[#08001f] to-[#30197d] w-[100%] min-h-[100vh] relative text-gray-200 ">
+    <div class="w-[800px] h-[180px] absolute top-[50%] left-[50%] -translate-x-1/2 -translate-y-1/2 before:content-[''] before:absolute before:w-[180px] before:h-[180px] before:bg-[#f41b75] before:rounded-[5px] before:left-[-70px] before:top-[-60px] before:z-[-1] after:content-[''] after:absolute after:w-[180px] after:h-[180px] after:bg-[#419aff] after:rounded-[50%] after:right-[-80px] after:bottom-[-80px] after:z-[-1]">
+     <div class="flex w-[100%] h-[100%] bg-[rgba(235,0,255,0.11)] justify-center items-center rounded-sm backdrop-blur-[35px]"><span class="text-[80px] relative w-[110px] inline-block text-center after:content-['HOURS'] after:text-[16px] after:absolute after:bottom-[-5px] after:left-[50%] after:translate-x-[-50%]" id="hrs">00</span><span class="text-[80px] relative w-[110px] inline-block text-center">:</span><span class="text-[80px] relative w-[110px] inline-block text-center after:content-['MINUTES'] after:text-[16px] after:absolute after:bottom-[-5px] after:left-[50%] after:translate-x-[-50%]" id="min">00</span><span class="text-[80px] relative w-[110px] inline-block text-center">:</span><span class="text-[80px] relative w-[110px] inline-block text-center after:content-['SECONDS'] after:text-[16px] after:absolute after:bottom-[-5px] after:left-[50%] after:translate-x-[-50%]" id="sec">00</span></div>
+    </div>
+    </div>
+    <script src="function.js">
+
+    </script>
+</body>
+</html>
